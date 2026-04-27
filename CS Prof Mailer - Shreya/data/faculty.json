@@ -1,0 +1,730 @@
+[
+  {
+    "name": "Adil Ahmad",
+    "email": "Adil.Ahmad@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Ahmad designs systems to secure sensitive computations, such as those related to health care, in diverse important scenarios, including in public clouds and enterprises.",
+    "category": "systems_security",
+    "matchScore": 3
+  },
+  {
+    "name": "Gail-Joon Ahn",
+    "email": "gahn@asu.edu",
+    "title": "Professor",
+    "research": "Information and systems security, security architectures for distributed systems, and security policy management.",
+    "category": "systems_security",
+    "matchScore": 2
+  },
+  {
+    "name": "Ali Altunkaya",
+    "email": "aaltunka@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Computer science education and software engineering.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Aman Arora",
+    "email": "aman.kbm@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Computer architecture, hardware security, and machine learning acceleration.",
+    "category": "systems_ml",
+    "matchScore": 3
+  },
+  {
+    "name": "Robert Atkinson",
+    "email": "Robert.Atkinson@asu.edu",
+    "title": "Associate Professor",
+    "research": "Intersection of cognitive science, informatics, and education, focusing on personalized learning environments.",
+    "category": "education",
+    "matchScore": 2
+  },
+  {
+    "name": "Jaejong Baek",
+    "email": "jbaek7@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Mobile and wireless network security issues like Telco (5G), Access Control, Blockchain, Digital Forensics, and Vehicle security.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Janaka Balasooriya",
+    "email": "Janaka.Balasooriya@asu.edu",
+    "title": "Teaching Professor",
+    "research": "Distributed systems, cloud computing, and software architectures.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Ayan Banerjee",
+    "email": "abanerj3@asu.edu",
+    "title": "Research Associate Professor",
+    "research": "Cyber-physical systems, medical device security, and trustworthy AI.",
+    "category": "systems_security",
+    "matchScore": 2
+  },
+  {
+    "name": "Tiffany Bao",
+    "email": "tbao@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Software security, vulnerability analysis, and automated exploit generation. Leading the SE-bot project (NSF CAREER) for AI-powered vulnerability detection, and the SENPAI project ($15M DARPA) for reverse engineering cyberphysical systems.",
+    "category": "security_ai",
+    "matchScore": 3
+  },
+  {
+    "name": "Chitta Baral",
+    "email": "chitta.baral@asu.edu",
+    "title": "Professor",
+    "research": "Knowledge representation, reasoning, and NLP. Directs the Laboratory of Cognition and Intelligence. Working on neuro-symbolic AI, LLM reasoning evaluation (Multi-LogiEval at EMNLP 2024), instruction tuning, and applying LLM agents to software engineering and healthcare.",
+    "category": "ai_nlp",
+    "matchScore": 5
+  },
+  {
+    "name": "Rida Bazzi",
+    "email": "bazzi@asu.edu",
+    "title": "Associate Professor",
+    "research": "Distributed computing, fault tolerance, and computer security.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Hani Ben Amor",
+    "email": "Hani.Benamor@asu.edu",
+    "title": "Associate Professor",
+    "research": "Artificial intelligence, machine learning, human-robot interaction, robot vision, and automatic motor skill acquisition.",
+    "category": "robotics",
+    "matchScore": 2
+  },
+  {
+    "name": "Dimitri Bertsekas",
+    "email": "dbertsek@asu.edu",
+    "title": "Professor",
+    "research": "Reinforcement learning, artificial intelligence, optimization, linear and nonlinear programming, and data communication networks.",
+    "category": "ai_ml",
+    "matchScore": 3
+  },
+  {
+    "name": "Chris Bryan",
+    "email": "cbryan16@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Information visualization, visual analytics, virtual reality, and data storytelling.",
+    "category": "visualization",
+    "matchScore": 2
+  },
+  {
+    "name": "Fulin Cai",
+    "email": "fcai4@asu.edu",
+    "title": "Research Assistant Professor",
+    "research": "Network science, social media analysis, and data mining.",
+    "category": "data_mining",
+    "matchScore": 2
+  },
+  {
+    "name": "K. Selcuk Candan",
+    "email": "candan@asu.edu",
+    "title": "Professor",
+    "research": "President's Professor and Director of CASCADE. Research: database/query processing, multimedia retrieval, scalable analytics, causal learning, and data integration for complex systems. Active NSF projects including APPEX and CausalBench.",
+    "category": "data_systems",
+    "matchScore": 3
+  },
+  {
+    "name": "Zhichao Cao",
+    "email": "zhichao.cao@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Internet of Things (IoT), mobile computing, and wireless sensing.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Bharatesh Chakravarthi",
+    "email": "bshettah@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Computer Vision and AI, event-based vision for ITS, human motion capture, and activity recognition.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Yinong Chen",
+    "email": "YINONG.CHEN@asu.edu",
+    "title": "Teaching Professor",
+    "research": "Software Engineering, Service-Oriented Computing, Visual Programming, Big data Processing, and Robotics.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "YooJung Choi",
+    "email": "yj.choi@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Probabilistic machine learning, tractable probabilistic modeling, and trustworthy AI. Published at NeurIPS 2024/2025 and UAI 2025 on probabilistic circuits, optimal transport, and fair AI-generated content. Teaches Statistical Machine Learning (CSE 575).",
+    "category": "ai_ml",
+    "matchScore": 4
+  },
+  {
+    "name": "Hasan Davulcu",
+    "email": "HDavulcu@asu.edu",
+    "title": "Professor",
+    "research": "Data mining, machine learning, NLP, and semantic web for social/cultural modeling. Directs the CIPS-AI Lab. Recent work on narrative detection in social networks, stance-directed AI architectures, and targeted text-based marketing using NLP (2024).",
+    "category": "ai_nlp",
+    "matchScore": 4
+  },
+  {
+    "name": "Joshua Daymude",
+    "email": "jdaymude@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Stochastic and distributed algorithms, self-organizing particle systems, programmable matter, and the amoebot model.",
+    "category": "theory",
+    "matchScore": 1
+  },
+  {
+    "name": "Adam Doupé",
+    "email": "adoupe@asu.edu",
+    "title": "Associate Professor",
+    "research": "Web security, vulnerability analysis, and automated software testing.",
+    "category": "security",
+    "matchScore": 3
+  },
+  {
+    "name": "Mohit Ebrahimi",
+    "email": "mohit.ebrahimi@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Cloud computing, parallel processing, and computer science pedagogy.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Nadia Elhamidy",
+    "email": "Nadia.Elhamidy@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Database systems, information retrieval, and data science education.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Sameh Elsharkawy",
+    "email": "selshark@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Computer networks, wireless communications, and cybersecurity education.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Adel Eltarhalli",
+    "email": "Adel.Eltarhalli@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Software development, mobile applications, and student-centered learning.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Kevin Engeholm",
+    "email": "kengehol@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Information security, network management, and cloud architecture.",
+    "category": "systems_security",
+    "matchScore": 2
+  },
+  {
+    "name": "David Enomoto",
+    "email": "David.Enomoto@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Systems programming, operating systems, and computer architecture.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Elham Ershad",
+    "email": "eershad@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Human-computer interaction, wearable technology, and accessible design.",
+    "category": "hci",
+    "matchScore": 2
+  },
+  {
+    "name": "Tom Esway",
+    "email": "Thomas.Esway@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Programming languages, compilers, and educational technology.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Xuerong Feng",
+    "email": "Xuerong.Feng@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Deep learning, natural language processing, and medical image analysis.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Stephanie Forrest",
+    "email": "steph@asu.edu",
+    "title": "Professor",
+    "research": "Artificial intelligence, computer security, software engineering, and biological modeling.",
+    "category": "ai_security",
+    "matchScore": 3
+  },
+  {
+    "name": "Samira Ghayekhloo",
+    "email": "samira.ghayekhloo@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Network security, intrusion detection systems, and machine learning for cybersecurity.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Emmanuel Gonzalez",
+    "email": "Emmanuel.Gonzalez.2@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Data structures and algorithms, competitive programming, and STEM education.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Nakul Gopalan",
+    "email": "Nakul.Gopalan@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Robotics, natural language grounding, and leveraging demonstrations for robot training. Directs the Logos Robotics Lab. Work on compositional instruction following with LLMs+RL (TMLR 2024), cross-embodiment motion planning (ICRA 2025), and teaching robots hierarchical tasks.",
+    "category": "robotics_nlp",
+    "matchScore": 3
+  },
+  {
+    "name": "James Gordon",
+    "email": "James.Gordon.2@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Software design patterns, agile methodologies, and full-stack development.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Sandeep Gupta",
+    "email": "Sandeep.Gupta@asu.edu",
+    "title": "Professor",
+    "research": "Mobile and pervasive computing, sensor systems, and green computing.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Dong-Su Han",
+    "email": "Dongsu.Han@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Cloud-native systems, serverless computing, and large-scale distributed databases.",
+    "category": "cloud_systems",
+    "matchScore": 4
+  },
+  {
+    "name": "Dianne Hansford",
+    "email": "Dianne.Hansford@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Geometric modeling and scientific visualization.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Soumya Indela",
+    "email": "Soumya.Indela@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Web development technologies and instructional design for computing.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Zilin Jiang",
+    "email": "zilinj@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Graph neural networks, signed and temporal network analysis, and interdisciplinary research.",
+    "category": "ai_ml",
+    "matchScore": 2
+  },
+  {
+    "name": "Subbarao Kambhampati",
+    "email": "rao@asu.edu",
+    "title": "Professor",
+    "research": "Planning and decision making in human-aware AI systems. Directs the Yochan Lab. Pioneering LLM-Modulo Frameworks (ICML 2024), using LLMs as idea generators paired with external symbolic verifiers. Researching LLM planning evaluation, cognitive orthotics, and RLHF-based agents.",
+    "category": "ai_planning",
+    "matchScore": 5
+  },
+  {
+    "name": "Drishika Kamle",
+    "email": "drishika@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Embedded systems security and Internet of Things (IoT) forensics.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Hannah Kerner",
+    "email": "Hannah.Kerner@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Machine learning for remote sensing, earth science, and planetary exploration. AI/ML Lead for NASA Harvest and NASA Acres. Working on Presto (Pre-trained Remote Sensing Transformer), global field boundary segmentation, and sustainable AI.",
+    "category": "ml_applied",
+    "matchScore": 3
+  },
+  {
+    "name": "Hokeun Kim",
+    "email": "Hokeun.Kim@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Cyber-physical systems security and hardware-software co-design.",
+    "category": "systems_security",
+    "matchScore": 2
+  },
+  {
+    "name": "Joo-Heon Kim",
+    "email": "jhkim@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Artificial intelligence and its applications in smart city technologies.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Myung-Dahng Kim",
+    "email": "Myung.Kim@asu.edu",
+    "title": "Teaching Professor",
+    "research": "Human-computer interaction, user experience design, and interactive systems.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Todd Knaus",
+    "email": "Todd.Knaus@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Cybersecurity, Software Engineering, Mobile Networks, and Cloud Computing.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Sruthi Kondaboina",
+    "email": "Sruthi.Kondaboina@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Machine learning for healthcare and predictive analytics.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Heewook Lee",
+    "email": "Heewook.Lee@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Bioinformatics, genomic data analysis, and computational biology.",
+    "category": "bioinformatics",
+    "matchScore": 2
+  },
+  {
+    "name": "Kookjin Lee",
+    "email": "Kookjin.Lee@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Scientific machine learning, deep learning, and computational physics.",
+    "category": "ai_ml",
+    "matchScore": 3
+  },
+  {
+    "name": "Yann-Hang Lee",
+    "email": "Yann.Lee@asu.edu",
+    "title": "Professor",
+    "research": "Embedded systems, real-time systems, software engineering, and mobile computing.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Joshua Levering",
+    "email": "jleverin@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "User-centric security, authentication systems, and privacy.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Baoxin Li",
+    "email": "Baoxin.Li@asu.edu",
+    "title": "Professor",
+    "research": "Computer vision, image/video processing, assistive technologies, few-shot learning, and GANs for biomedical imaging (ICPR/BHI/BMVC 2024).",
+    "category": "cv_ml",
+    "matchScore": 4
+  },
+  {
+    "name": "Ming Li",
+    "email": "mli89@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Trustworthy machine learning, adversarial AI, and differential privacy.",
+    "category": "ai_ml",
+    "matchScore": 3
+  },
+  {
+    "name": "Chenguang Liu",
+    "email": "cliu181@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Large scale database management systems and spatial data processing.",
+    "category": "data_systems",
+    "matchScore": 3
+  },
+  {
+    "name": "Huan Liu",
+    "email": "huanliu@asu.edu",
+    "title": "Professor",
+    "research": "Regents Professor directing the DMML Lab. Research: data mining, social computing, and feature selection. Recent work (2024) on Ontology-Aware RAG for cybersecurity education, multimodal fact-checking, causal spatio-temporal learning, LLM reasoning distillation, and cross-platform social dynamics analysis.",
+    "category": "ai_data_mining",
+    "matchScore": 5
+  },
+  {
+    "name": "Xinxin Liu",
+    "email": "xliu512@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Natural language processing and sentiment analysis.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Ross Maciejewski",
+    "email": "Ross.Maciejewski@asu.edu",
+    "title": "Professor",
+    "research": "Director of VADER Lab. Visual analytics, non-photorealistic rendering, and geographic visualization.",
+    "category": "visualization",
+    "matchScore": 2
+  },
+  {
+    "name": "Ariane Middel",
+    "email": "ariane.middel@asu.edu",
+    "title": "Associate Professor",
+    "research": "Urban microclimate, environmental modeling, and sustainability.",
+    "category": "environmental",
+    "matchScore": 1
+  },
+  {
+    "name": "Ryan Meuth",
+    "email": "rmeuth@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Robotics, automation, and computer science engineering education.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Arunachalam Muthuraman",
+    "email": "amuthura@asu.edu",
+    "title": "Associate Teaching Professor",
+    "research": "Computer Networks, Network Security, and Distributed Systems.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Jaron Mink",
+    "email": "Jaron.Mink@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Usable security, machine learning, and system security.",
+    "category": "security_ml",
+    "matchScore": 3
+  },
+  {
+    "name": "Ozgur Ozmen",
+    "email": "oozmen@asu.edu",
+    "title": "Associate Professor",
+    "research": "Distributed systems, network protocols, and performance modeling.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Satya Parupudi",
+    "email": "parupudi@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "IoT device management and scalable web architectures.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Andrea Richa",
+    "email": "Andrea.Richa@asu.edu",
+    "title": "Professor",
+    "research": "Theoretical computer science, programmable matter, and distributed systems.",
+    "category": "theory",
+    "matchScore": 1
+  },
+  {
+    "name": "Zahra Sadri Moshkenani",
+    "email": "zsadrimo@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Artificial Intelligence in education and cognitive modeling.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Hasti Seifi",
+    "email": "Hasti.Seifi@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Haptics, human-computer interaction, and design of tactile interfaces.",
+    "category": "hci",
+    "matchScore": 1
+  },
+  {
+    "name": "Justin Selgrad",
+    "email": "Justin.Selgrad@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Parallel programming and multicore system performance.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Arunabha Sen",
+    "email": "asen@asu.edu",
+    "title": "Professor",
+    "research": "Resource allocation in wireless networks and graph theory applied to networks.",
+    "category": "networks",
+    "matchScore": 1
+  },
+  {
+    "name": "Yan Shoshitaishvili",
+    "email": "yans@asu.edu",
+    "title": "Associate Professor",
+    "research": "Co-director of SEFCOM Lab. Automated software security, binary analysis (angr framework), vulnerability research, and cybersecurity education (pwn.college). Captain Emeritus of Shellphish CTF team.",
+    "category": "security",
+    "matchScore": 3
+  },
+  {
+    "name": "Aviral Shrivastava",
+    "email": "Aviral.Shrivastava@asu.edu",
+    "title": "Professor",
+    "research": "Compilers, embedded systems architecture, and low-power computing.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Siddharth Srivastava",
+    "email": "siddharth.srivastava@asu.edu",
+    "title": "Associate Professor",
+    "research": "Directs the AAIR Lab. Generalized planning, decision making under uncertainty, and human-aware robotics. Published at AAAI/ICAPS 2024 on hierarchical planning with zero-shot option invention, epistemic exploration in non-stationary environments, and learning symbolic representations from raw robot data.",
+    "category": "ai_planning",
+    "matchScore": 4
+  },
+  {
+    "name": "Farideh Tadayon",
+    "email": "tadayon@asu.edu",
+    "title": "Teaching Professor",
+    "research": "Data science foundations and quantitative methods.",
+    "category": "teaching",
+    "matchScore": 1
+  },
+  {
+    "name": "Erik Trickel",
+    "email": "Erik.Trickel@asu.edu",
+    "title": "Assistant Teaching Professor",
+    "research": "Binary analysis, automated exploitation, and secure software development.",
+    "category": "teaching",
+    "matchScore": 2
+  },
+  {
+    "name": "Sarma Vrudhula",
+    "email": "vrudhula@asu.edu",
+    "title": "Professor",
+    "research": "Electronic design automation, logic synthesis, and stochastic optimization.",
+    "category": "hardware",
+    "matchScore": 1
+  },
+  {
+    "name": "Jin Wang",
+    "email": "jinwang18@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Wireless networks, sensor networks, and edge computing.",
+    "category": "networks",
+    "matchScore": 2
+  },
+  {
+    "name": "Fish Wang",
+    "email": "fishw@asu.edu",
+    "title": "Associate Professor",
+    "research": "Automated security analysis and large-scale software security.",
+    "category": "security",
+    "matchScore": 3
+  },
+  {
+    "name": "Kuai Xu",
+    "email": "Kuai.Xu@asu.edu",
+    "title": "Professor",
+    "research": "Internet management, monitoring, and forensic analysis.",
+    "category": "networks",
+    "matchScore": 2
+  },
+  {
+    "name": "Guoliang Xue",
+    "email": "xue@asu.edu",
+    "title": "Professor",
+    "research": "Survivability and security of computer networks and sensor networks.",
+    "category": "networks",
+    "matchScore": 1
+  },
+  {
+    "name": "Yezhou Yang",
+    "email": "yz.yang@asu.edu",
+    "title": "Associate Professor",
+    "research": "Directs the Active Perception Group. Cognitive robotics, computer vision, and grounding language in perception. Published 4 papers at CVPR 2024 and 3 at ECCV 2024. Research on autonomous vehicles, medical assistive tech, and AI-generated media detection.",
+    "category": "cv_robotics",
+    "matchScore": 4
+  },
+  {
+    "name": "Yalin Wang",
+    "email": "ylwang@asu.edu",
+    "title": "Professor",
+    "research": "Medical imaging, surface modeling, and computer-aided diagnosis.",
+    "category": "cv_medical",
+    "matchScore": 3
+  },
+  {
+    "name": "Hua Wei",
+    "email": "hua.wei@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Directs the DaRL Group. Deep reinforcement learning, multi-agent systems for intelligent transportation. Working on LLMs in multi-agent frameworks, sim-to-real transfer, trustworthy deep learning, and curriculum learning for traffic control. Maintains CityFlow and LibSignal simulators.",
+    "category": "rl_agents",
+    "matchScore": 4
+  },
+  {
+    "name": "Xusheng Xiao",
+    "email": "Xusheng.Xiao@asu.edu",
+    "title": "Associate Professor",
+    "research": "Directs the RISE Lab. LLM-enhanced software analysis, cyber threat intelligence knowledge graphs (COLM 2024), smart contract vulnerability fixing (ICSME 2024), Android malware detection (ICSE 2024), and APT detection (NDSS 2024).",
+    "category": "security_ai",
+    "matchScore": 5
+  },
+  {
+    "name": "Yingzhen Yang",
+    "email": "Yingzhen.Yang@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Directs the Statistical Deep Learning Lab. Statistical machine learning theory, generalization analysis, deep neural network training, diffusion models for generation and graph learning, and medical imaging (Mayo Seed Grant for tumor detection).",
+    "category": "ai_ml",
+    "matchScore": 4
+  },
+  {
+    "name": "Stephen Yau",
+    "email": "yau@asu.edu",
+    "title": "Professor",
+    "research": "Trustworthy systems, software verification, and cloud-based services.",
+    "category": "systems",
+    "matchScore": 2
+  },
+  {
+    "name": "Yu Zhang",
+    "email": "Yu.Zhang.442@asu.edu",
+    "title": "Associate Professor",
+    "research": "Planning and execution in multi-robot systems and human-robot teaming.",
+    "category": "robotics",
+    "matchScore": 2
+  },
+  {
+    "name": "Ming Zhao",
+    "email": "mingzhao@asu.edu",
+    "title": "Associate Professor",
+    "research": "Cloud computing, storage systems, and resource management.",
+    "category": "cloud_systems",
+    "matchScore": 4
+  },
+  {
+    "name": "Ben Zhou",
+    "email": "benzhou@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Approaches inspired by human cognitive processes like analogy and experiential knowledge.",
+    "category": "ai_cognitive",
+    "matchScore": 3
+  },
+  {
+    "name": "Jia Zou",
+    "email": "Jia.Zou@asu.edu",
+    "title": "Assistant Professor",
+    "research": "Directs the CACTUS Lab. NSF CAREER awardee. Research on ML model serving inside databases, DeepMapping for lossless compression (ICDE 2024), serving deep learning models in relational databases (EDBT 2024), and identity document fraud detection (IEEE Big Data 2024).",
+    "category": "data_systems_ml",
+    "matchScore": 4
+  }
+]

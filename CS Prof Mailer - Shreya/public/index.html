@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASU Faculty Mailer — Personalized Cold Email Automation</title>
+  <meta name="description" content="Automated personalized email outreach tool for ASU Computer Science faculty" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ─── Ambient Background ─── -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ─── Header ─── -->
+  <header id="app-header">
+    <div class="header-left">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect rx="8" width="32" height="32" fill="url(#lg)"/><path d="M9 22V12l7-5 7 5v10" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 22v-5h6v5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="lg" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs></svg>
+      </div>
+      <div>
+        <h1>ASU Faculty Mailer</h1>
+        <p class="subtitle">Personalized Summer 2026 Internship Outreach</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="stat-pills" id="stat-pills">
+        <div class="pill" id="pill-total"><span class="pill-num">0</span><span class="pill-label">Total</span></div>
+        <div class="pill pill-personalized" id="pill-personalized"><span class="pill-num">0</span><span class="pill-label">Custom</span></div>
+        <div class="pill pill-sent" id="pill-sent"><span class="pill-num">0</span><span class="pill-label">Sent</span></div>
+        <div class="pill pill-remaining" id="pill-remaining"><span class="pill-num">0</span><span class="pill-label">Remaining</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── Main Layout ─── -->
+  <main id="app-main">
+    <!-- Left: Email Preview Panel -->
+    <section class="panel composer-panel" id="composer-panel">
+      <div class="panel-header">
+        <h2>✉️ Email Preview</h2>
+        <p class="hint">Each professor gets a <strong>personalized email</strong> based on their research. Click <em>Preview</em> on any professor to see their unique email.</p>
+      </div>
+
+      <div class="mode-toggle">
+        <button class="mode-btn active" id="btn-mode-auto">🎯 Auto-Personalized</button>
+        <button class="mode-btn" id="btn-mode-custom">✏️ Custom Override</button>
+      </div>
+
+      <!-- Custom override fields (hidden by default) -->
+      <div id="custom-fields" style="display:none">
+        <div class="form-group">
+          <label for="email-subject">Subject Line Override</label>
+          <input type="text" id="email-subject" placeholder="Custom subject…" />
+        </div>
+        <div class="form-group">
+          <label for="email-body">Body Override (HTML)</label>
+          <textarea id="email-body" rows="10" placeholder="Custom body…"></textarea>
+        </div>
+      </div>
+
+      <!-- Preview Card -->
+      <div class="preview-card" id="preview-card">
+        <div class="preview-header">
+          <h3>📨 Select a professor to preview their email</h3>
+        </div>
+        <div class="preview-meta" id="preview-meta" style="display:none">
+          <span><strong>To:</strong> <span id="preview-to"></span></span>
+          <span><strong>Subject:</strong> <span id="preview-subject"></span></span>
+          <span id="preview-badge-wrap"></span>
+        </div>
+        <div class="preview-body" id="preview-body">
+          <p style="color: var(--text-muted); text-align:center; padding: 40px 0;">
+            Click "Preview" on any professor card to see their personalized email →
+          </p>
+        </div>
+      </div>
+
+      <div class="composer-actions">
+        <button class="btn btn-primary" id="btn-send-selected">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg>
+          Send Selected
+        </button>
+        <button class="btn btn-danger" id="btn-send-all">🚀 Send All Unsent</button>
+      </div>
+    </section>
+
+    <!-- Right: Faculty Directory -->
+    <section class="panel directory-panel" id="directory-panel">
+      <div class="panel-header">
+        <h2>👥 Faculty Directory</h2>
+        <div class="dir-controls">
+          <input type="text" id="search-input" placeholder="Search by name, email, research area, or category…" />
+          <div class="filter-row">
+            <select id="filter-status">
+              <option value="all">All</option>
+              <option value="unsent">Unsent Only</option>
+              <option value="sent">Sent Only</option>
+            </select>
+            <select id="filter-rank">
+              <option value="all">All Ranks</option>
+              <option value="Professor">Professor</option>
+              <option value="Associate Professor">Associate Professor</option>
+              <option value="Assistant Professor">Assistant Professor</option>
+              <option value="Teaching">Teaching Faculty</option>
+            </select>
+            <select id="filter-match">
+              <option value="all">All Match Scores</option>
+              <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+              <option value="4">⭐⭐⭐⭐+ (4+)</option>
+              <option value="3">⭐⭐⭐+ (3+)</option>
+            </select>
+            <button class="btn btn-sm btn-ghost" id="btn-select-all">Select All Visible</button>
+            <button class="btn btn-sm btn-ghost" id="btn-deselect-all">Deselect All</button>
+          </div>
+        </div>
+      </div>
+      <div class="faculty-list" id="faculty-list"></div>
+    </section>
+  </main>
+
+  <!-- ─── Toast Container ─── -->
+  <div id="toast-container"></div>
+
+  <!-- ─── Send Progress Modal ─── -->
+  <div class="modal-overlay" id="progress-modal" style="display:none">
+    <div class="modal-card">
+      <h3>📤 Sending Personalized Emails…</h3>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p class="progress-text" id="progress-text">Initializing…</p>
+      <div class="progress-log" id="progress-log"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
